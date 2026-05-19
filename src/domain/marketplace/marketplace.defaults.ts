@@ -1,0 +1,58 @@
+import type { MarketplaceFeeConfig } from '../pricing/pricing.types';
+
+const now = new Date().toISOString();
+
+export const defaultMarketplaceFees: MarketplaceFeeConfig[] = [
+  {
+    id: 'marketplace-mercado-livre',
+    marketplace: 'mercado_livre',
+    name: 'Mercado Livre',
+    commissionPercent: 16,
+    fixedFee: 6,
+    taxPercent: 6,
+    financialFeePercent: 0,
+    defaultShippingCost: 18,
+    isActive: true,
+    createdAt: now,
+    updatedAt: now,
+  },
+  {
+    id: 'marketplace-shopee',
+    marketplace: 'shopee',
+    name: 'Shopee',
+    commissionPercent: 14,
+    fixedFee: 4,
+    taxPercent: 6,
+    financialFeePercent: 2,
+    defaultShippingCost: 12,
+    isActive: true,
+    createdAt: now,
+    updatedAt: now,
+  },
+  {
+    id: 'marketplace-amazon',
+    marketplace: 'amazon',
+    name: 'Amazon',
+    commissionPercent: 15,
+    fixedFee: 0,
+    taxPercent: 6,
+    financialFeePercent: 0,
+    defaultShippingCost: 15,
+    isActive: true,
+    createdAt: now,
+    updatedAt: now,
+  },
+  {
+    id: 'marketplace-magalu',
+    marketplace: 'magalu',
+    name: 'Magalu',
+    commissionPercent: 13,
+    fixedFee: 3,
+    taxPercent: 6,
+    financialFeePercent: 0,
+    defaultShippingCost: 16,
+    isActive: true,
+    createdAt: now,
+    updatedAt: now,
+  },
+];
